@@ -1,0 +1,46 @@
+MLA202 Practical Test Solutions
+
+This repository contains solutions for the MLA202 Practical Test, which includes three problems:
+Q-Learning on GridWorld
+Deep Q-Network (DQN) for CartPole
+Debugging and comparing Q-Learning
+
+Problem 1: Q-Learning on GridWorld
+
+Goal: Solve a 5×5 GridWorld with walls using Q-Learning.
+Technique: Tabular Q-Learning
+Details:
+
+Action selection with ε-greedy policy
+
+Q-table updated using:
+Q(s,a) = Q(s,a) + α * [r + γ * max Q(s',a') - Q(s,a)]
+Key parameters: learning rate, discount factor, exploration rate
+
+Problem 2: CartPole with Deep Q-Network (DQN)
+
+Goal: Balance the CartPole using a neural network to approximate Q-values.
+Technique: Deep Q-Learning
+Details:
+
+Q-values predicted by a neural network for each action
+Experience replay buffer for stable learning
+ε-greedy exploration policy
+Adam optimizer with Mean Squared Error loss
+Target network used to improve stability
+
+Problem 3: Debugging Q-Learning
+
+Goal: Compare and fix Q-Learning implementations.
+Technique: Performance analysis of Q-Learning
+Details:
+
+Identify bugs in action selection, Q-value updates, and epsilon decay
+Compare success rate and convergence of buggy vs fixed versions
+Visual comparison using plots
+
+Expected Output
+
+problem1_results.png – GridWorld training curves
+problem2_results.png – CartPole DQN training curves
+problem3_comparison.png – Comparison of buggy vs fixed Q-Learning
